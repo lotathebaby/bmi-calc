@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="index.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap"
+      rel="stylesheet"
+    />
+    <title>Monthly calculator</title>
+  </head>
+  <body>
+    <div class="container">
+      <h2 class="title">BMI calculator</h2>
+      <p class="description">
+        A pro-health tool used to calculate your Body mass index using your
+        width and height.
+      </p>
+      <form class="form">
+        <div class="name">
+          <label for="name">Name</label>
+          <input type="text" class="name" id="name" />
+        </div>
+
+        <div class="age">
+          <label for="age">Age</label>
+          <input type="number" class="age" id="age" />
+        </div>
+
+        <div class="weight">
+          <label for="weight">Weight (in kg)</label>
+          <input type="number" class="weight" id="weight" />
+        </div>
+
+        <div class="height">
+          <label for="height">Height (in cm)</label>
+          <input type="number" class="height" id="height" />
+        </div>
+        <button class="submit" id="submit">Get Result</button>
+      </form>
+
+      <div class="results-container">
+        <h3>Your BMI results</h3>
+        <div class="results">
+          <p class="result name-value"><span>Name:</span> John Doe</p>
+          <p class="result age-value"><span>Age:</span> 24</p>
+          <p class="result weight-value"><span>Weight:</span> 128kg</p>
+          <p class="result height-value"><span>Height:</span> 113cm</p>
+          <p class="result BMI-value"><span>Name:</span> 128kg/m</p>
+          <p class="result verdict-value">Overweight</p>
+        </div>
+      </div>
+
+      <ul class="history"></ul>
+      <button class="history-btn">History</button>
+      <button class="reset">Reset</button>
+    </div>
+    <script src="index.js"></script>
+  </body>
+</html>
